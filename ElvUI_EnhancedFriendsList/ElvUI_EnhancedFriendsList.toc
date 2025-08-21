@@ -1,7 +1,7 @@
 ﻿## Interface: 30300
 ## Author: Apollyon, Bunny
 ## Version: 1.09
-## Title: |cff1784d1E|r|cffe5e3e3lvUI|r |cff1784d1E|r|cffe5e3e3nhanced|r |cff1784d1F|r|cffe5e3e3riends|r |cff1784d1L|r|cffe5e3e3ist|r
+## Title: |cff1784d1E|cff3399d1l|cff4daed1v|cff66c3d1U|cff80d8d1I|r |cffffffffEnhanced Friends List|r
 ## SavedVariables: EnhancedFriendsListDB
 ## RequiredDeps: ElvUI
 
